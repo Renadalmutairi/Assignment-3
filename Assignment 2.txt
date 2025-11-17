@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Club Registration</title>
+</head>
+
+<body>
+
+    <h2>Join Our Programming Club 🦃</h2>
+
+    <form action="#" method="post">
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@domain.com" required><br><br>
+
+        <label for="id">Student ID:</label><br>
+        <input type="text" id="id" name="id" placeholder="2021xxxxx" pattern="[0-9]{9}" required><br><br>
+
+        <label for="major">Major:</label><br>
+        <select id="major" name="major" required>
+            <option value="">Select your major</option>
+            <option value="cs">Computer Science</option>
+            <option value="it">Information Technology</option>
+            <option value="is">Information Systems</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <p>Preferred Team:</p>
+        <input type="radio" id="tech" name="team" value="tech" required>
+        <label for="tech">Front end</label><br>
+
+        <input type="radio" id="design" name="team" value="design">
+        <label for="design">Back end</label><br>
+
+        <input type="radio" id="pr" name="team" value="pr">
+        <label for="pr">App development </label><br><br>
+
+        <p>Skills (optional):</p>
+        <input type="checkbox" id="coding" name="skills" value="coding">
+        <label for="coding">Coding</label><br>
+
+        <input type="checkbox" id="writing" name="skills" value="writing">
+        <label for="writing">Writing</label><br>
+
+        <input type="checkbox" id="designskill" name="skills" value="design">
+        <label for="designskill">Design</label><br><br>
+
+        <label for="why">Why do you want to join?</label><br>
+        <textarea id="why" name="why" rows="4" placeholder="Tell us a bit about you..."></textarea><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
